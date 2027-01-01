@@ -1,0 +1,21 @@
+
+Puzzle: 100x100, 7230 given, 2770 blank
+
+Block 1 (rows 1-10, columns 1-10)
+        1   2   3   4   5   6   7   8   9  10
+   1   14   .  10   7  15   .  66  46   2  90
+   2   71  26   .   .  24  31  75   .  94  84
+   3  100  44  70   .  11  93   .  33  97  72
+   4    .  22   .  57   .   .  89  51  73  83
+   5    8   .  38  19  80  59   .   .   1  36
+   6   32  85  48  88  61   .   .  91   .   6
+   7   41  18  29   .  12  78  65   .  67  25
+   8   54  42   .   .  69   .  45  56  35   .
+   9   55  27  58  95  77  23   9  17  39  98
+  10    .  62  21  86   .   3   .  16  60  68
+
+--- OpenMP (shared memory) ---
+Workers: 4097   schedule: dynamic (chunk 1)
+Solving... (every solution is counted)
+
+libgomp: Thread creation failed: Resource temporarily unavailable

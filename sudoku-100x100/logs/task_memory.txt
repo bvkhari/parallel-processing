@@ -1,0 +1,3 @@
+T=2000 Execution time : 5.134412 s Task setup     : 0.053635 s (2000 tasks, 2.74 MB) Peak memory    : 16.0 MB 
+T=20000 Execution time : 5.988124 s Task setup     : 0.869720 s (20000 tasks, 31.56 MB) Peak memory    : 49.1 MB 
+T=100000 Execution time : 10.044898 s Task setup     : 5.810180 s (100000 tasks, 167.93 MB) Peak memory    : 211.2 MB 

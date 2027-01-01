@@ -1,0 +1,6 @@
+set timeout 120
+log_user 1
+spawn ./sudoku_omp
+foreach {p a} {"Your choice" 1 "blank cells" 2770 "Random seed" 3 "of threads" 10} { expect -re "$p.*\\]: \r\n"; send "$a\r" }
+foreach a {"show 45" "set 1 2 14" "picture images/puzzle.bmp" "solve"} { expect "> \r\n"; send "$a\r" }
+expect eof

@@ -1,0 +1,5 @@
+16 exit=0 Execution time : 0.927639 s Peak memory    : 29.2 MB per process, 459.8 MB all processes 
+64 exit=0 Execution time : 3.675375 s Peak memory    : 31.8 MB per process, 1893.1 MB all processes 
+128 exit=0 Execution time : 7.536091 s Peak memory    : 34.5 MB per process, 3859.1 MB all processes 
+256 exit=0 Execution time : 15.332737 s Peak memory    : 31.1 MB per process, 7422.4 MB all processes 
+384 exit=0 Execution time : 22.449444 s Peak memory    : 26.5 MB per process, 8581.3 MB all processes 

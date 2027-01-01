@@ -1,0 +1,87 @@
+spawn ./sudoku_omp
+=== 100x100 Sudoku solver ===
+1 = make a new puzzle   2 = read a picture   3 = read a text file
+Your choice [1]: 
+1
+Number of blank cells (more blanks = more work) [2770]: 
+2770
+Random seed [3]: 
+3
+Number of threads [4]: 
+10
+
+Puzzle: 100x100, 7230 given, 2770 blank
+
+Block 1 (rows 1-10, columns 1-10)
+        1   2   3   4   5   6   7   8   9  10
+   1   93  88  81  82  43  13  59   .  26   .
+   2   84  68  21   .  76  71   .   .  31  35
+   3    .  41   .  72  22   .  15   .  95  16
+   4   63   .   .   .  53   .  74  52  25   .
+   5    .   9  79  37  45  89  56  28   .  10
+   6    .   .  47  90   4   .  40  33  54  49
+   7   87  19   .   .   .  85  62   .   .   6
+   8   24  64  55  11  92  69   8   .   .  70
+   9   58  17  80  51  83  14   .  27  57  18
+  10   98  91  39  29  48  94  50  86  23  42
+
+Commands: show <block 1-100> | set <row> <column> <number> (0 = blank)
+          save <file.txt> | picture <file.bmp> | solve | quit
+> 
+show 45
+
+Block 45 (rows 41-50, columns 41-50)
+       41  42  43  44  45  46  47  48  49  50
+  41   52   .   . 100  24  25  55   .   8  64
+  42   30   .   .  70  96   7  47  65  40   1
+  43   33   4  90  49  93  54  81  13  59  88
+  44   78   .   .   .   .  31   3   .  74   .
+  45    .  48  29   .  73   .  79   .  56   9
+  46   36   .  61   .  44  34  60  12  15  41
+  47   27  83  51  18  87  57   .  85  62   .
+  48   77   .  82  46   .  26  80  14  38  17
+  49   67  22  72  16   .  95  39  94  50  91
+  50   28   .   .  10  84   .   .   .   2   .
+
+Commands: show <block 1-100> | set <row> <column> <number> (0 = blank)
+          save <file.txt> | picture <file.bmp> | solve | quit
+> 
+set 1 2 14
+Not allowed: 14 is already in that row, column or block.
+
+Commands: show <block 1-100> | set <row> <column> <number> (0 = blank)
+          save <file.txt> | picture <file.bmp> | solve | quit
+> 
+picture images/puzzle.bmp
+Saved images/puzzle.bmp
+
+Commands: show <block 1-100> | set <row> <column> <number> (0 = blank)
+          save <file.txt> | picture <file.bmp> | solve | quit
+> 
+solve
+
+--- OpenMP (shared memory) ---
+Workers: 10   schedule: dynamic (chunk 1)
+Solving... (every solution is counted)
+
+Task distribution
+Thread      tasks          nodes   busy (s)   share
+0             226        3655618      4.378    8.6%
+1             174        3935264      4.468    9.2%
+2             208        4093464      4.373    9.6%
+3             187        4793775      4.368   11.3%
+4             181        4878175      4.373   11.5%
+5             299        3946935      4.375    9.3%
+6             304        3902702      4.368    9.2%
+7             164        3629878      4.373    8.5%
+8             136        4988583      4.490   11.7%
+9             121        4756813      4.401   11.2%
+Load imbalance (most / average): work 1.172, time 1.021
+
+Solutions      : 221184
+Checksum       : 5743f966dab7f000
+Nodes searched : 42622009
+Execution time : 4.542621 s
+Threads asked / given : 10 / 10
+Task setup     : 0.052241 s (2000 tasks, 2.74 MB)
+Peak memory    : 63.8 MB

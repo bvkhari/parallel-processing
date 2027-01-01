@@ -1,0 +1,7 @@
+sudoku_seq
+sudoku_omp
+sudoku_mpi
+*.dSYM/
+.DS_Store
+sudoku_baseline.txt
+solution.txt

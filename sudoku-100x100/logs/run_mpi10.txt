@@ -1,0 +1,39 @@
+
+Puzzle: 100x100, 7230 given, 2770 blank
+
+Block 1 (rows 1-10, columns 1-10)
+        1   2   3   4   5   6   7   8   9  10
+   1   93  88  81  82  43  13  59   .  26   .
+   2   84  68  21   .  76  71   .   .  31  35
+   3    .  41   .  72  22   .  15   .  95  16
+   4   63   .   .   .  53   .  74  52  25   .
+   5    .   9  79  37  45  89  56  28   .  10
+   6    .   .  47  90   4   .  40  33  54  49
+   7   87  19   .   .   .  85  62   .   .   6
+   8   24  64  55  11  92  69   8   .   .  70
+   9   58  17  80  51  83  14   .  27  57  18
+  10   98  91  39  29  48  94  50  86  23  42
+
+--- MPI (distributed memory) ---
+Workers: 10   schedule: dynamic (chunk 1)
+Solving... (every solution is counted)
+
+Task distribution
+Rank        tasks          nodes   busy (s)   share
+1             295        5203528      5.772   12.2%
+2             267        4447119      5.772   10.4%
+3             247        4993279      5.763   11.7%
+4             114        4169636      5.806    9.8%
+5             233        4054242      5.777    9.5%
+6             118        5070129      5.854   11.9%
+7             245        4766862      5.777   11.2%
+8             242        5400503      5.916   12.7%
+9             239        4475909      5.772   10.5%
+Load imbalance (most / average): work 1.141, time 1.020
+
+Solutions      : 221184
+Checksum       : 5743f966dab7f000
+Nodes searched : 42622009
+Execution time : 6.031338 s
+Task setup     : 0.097613 s (2000 tasks, 2.74 MB per process)
+Peak memory    : 22.8 MB per process, 226.3 MB all processes

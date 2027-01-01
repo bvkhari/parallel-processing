@@ -1,0 +1,44 @@
+
+Puzzle: 100x100, 7230 given, 2770 blank
+
+Block 1 (rows 1-10, columns 1-10)
+        1   2   3   4   5   6   7   8   9  10
+   1   14   .  10   7  15   .  66  46   2  90
+   2   71  26   .   .  24  31  75   .  94  84
+   3  100  44  70   .  11  93   .  33  97  72
+   4    .  22   .  57   .   .  89  51  73  83
+   5    8   .  38  19  80  59   .   .   1  36
+   6   32  85  48  88  61   .   .  91   .   6
+   7   41  18  29   .  12  78  65   .  67  25
+   8   54  42   .   .  69   .  45  56  35   .
+   9   55  27  58  95  77  23   9  17  39  98
+  10    .  62  21  86   .   3   .  16  60  68
+
+--- OpenMP (shared memory) ---
+Workers: 4096   schedule: dynamic (chunk 1)
+Solving... (every solution is counted)
+
+Task distribution
+Thread      tasks          nodes   busy (s)   share
+0               0              0      0.000    0.0%
+1             185          14221      0.023    4.2%
+2              52           7638      0.024    2.2%
+3              78           7676      0.024    2.3%
+4              78           8885      0.022    2.6%
+5             144           9812      0.023    2.9%
+6             147          11706      0.023    3.4%
+7              66           7749      0.022    2.3%
+...
+4092            0              0      0.000    0.0%
+4093            0              0      0.000    0.0%
+4094            0              0      0.000    0.0%
+4095            0              0      0.000    0.0%
+Load imbalance (most / average): work 2298.519, time 256.176
+
+Solutions      : 18432
+Checksum       : d59e7b32eee59400
+Nodes searched : 603671
+Execution time : 0.505143 s
+Threads asked / given : 4096 / 4096
+Task setup     : 0.264393 s (2000 tasks, 5.88 MB)
+Peak memory    : 93.4 MB
