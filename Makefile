@@ -1,11 +1,11 @@
-# Builds the labs, assignments and cluster check. The Sudoku programs have their own folders and targets.
+# Builds the labs, exercises, assignments and cluster check. The Sudoku programs have their own folders and targets.
 # Mac (Homebrew):  make OMPCC=gcc-16      Linux / Raspberry Pi:  make
 CC     ?= cc
 OMPCC  ?= gcc
 MPICC  ?= mpicc
 CFLAGS ?= -O3 -std=gnu11 -w
 
-MPI_SRC := $(wildcard labs/lab1-*/*.c labs/lab2-*/*.c assignments/assignment3-*/*.c) cluster-check/cluster_check.c
+MPI_SRC := $(wildcard labs/lab1-*/*.c labs/lab2-*/*.c labs/lab3-*/*.c exercises/*/*.c assignments/assignment2-*/*.c assignments/assignment3-*/*.c) cluster-check/cluster_check.c
 OMP_SRC := $(wildcard labs/lab6-*/*.c labs/lab7-*/*.c assignments/assignment4-*/*.c assignments/assignment5-*/*.c)
 CUDA_SRC := $(wildcard labs/lab8-*/*.cu)
 SUDOKU  := sudoku-9x9 sudoku-100x100
