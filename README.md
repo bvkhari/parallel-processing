@@ -11,10 +11,11 @@ C programs using MPI, OpenMP and CUDA, ending with a parallel Sudoku solver for 
 | [`sudoku-100x100/`](sudoku-100x100) | Group project, final version. Reads an N×N Sudoku (4×4 to 100×100) from a picture and counts every solution. Sequential, OpenMP and MPI programs. |
 | [`sudoku-9x9/`](sudoku-9x9) | Group project, first version, for 9×9 puzzles. |
 | [`cluster-check/`](cluster-check) | Checks that an MPI cluster works: nodes, ring, messages and compute. |
-| [`labs/`](labs) | Lab 1 (MPI basics), Lab 2 (MPI communication), Lab 6 (OpenMP hello), Lab 7 (Pi with OpenMP). |
+| [`assignments/`](assignments) | Assignment 3 (MPI: first-zero search, Pi), Assignment 4 (OpenMP: matrix multiplication), Assignment 5 (OpenMP: heat distribution). |
+| [`labs/`](labs) | Lab 1 (MPI basics), Lab 2 (MPI communication), Lab 6 (OpenMP hello), Lab 7 (Pi with OpenMP), Lab 8 (CUDA). |
 | [`reports/`](reports) | Reports for Assignments 3 to 5 and Labs 6 to 8, and the project slides. |
 
-The source code for Assignments 3 to 5 and Lab 8 (CUDA) is not included as separate files. Only their reports are here.
+The programs were renamed for this repository, so the reports show their original file names. The helper scripts mentioned in the reports and comments, such as `plot_contour.py`, are not included.
 
 ## Results
 
@@ -42,6 +43,8 @@ brew install gcc open-mpi
 make OMPCC=gcc-16
 ```
 
+Lab 8 needs an NVIDIA GPU and the CUDA toolkit: `make cuda`.
+
 ## Run
 
 ```bash
@@ -57,12 +60,19 @@ cd sudoku-9x9
 ./sudoku_seq sudoku_puzzle.jpg   # read a puzzle from a picture
 ```
 
-Lab programs are built next to their source as `.out` files, for example `mpirun -np 4 labs/lab1-mpi-basics/MPIHello.out`.
+Lab and assignment programs are built next to their source as `.out` files:
+
+```bash
+mpirun -np 4 labs/lab1-mpi-basics/MPIHello.out
+mpirun -np 4 assignments/assignment3-mpi/pi_midpoint.out 1000000
+./assignments/assignment4-openmp-matrix/matmul_outer.out 590 8       # N, threads
+./assignments/assignment5-openmp-heat/heat_omp.out 1000 5000 4       # N, iterations, threads
+```
 
 ## Credits
 
 - The Sudoku solver was a group project.
-- Some lab programs are based on starter code from the course. `reduce.c` is by Wes Kendall ([mpitutorial.com](https://www.mpitutorial.com)). `mpi_scatter.c` and `mpi_vector.c` are by Blaise Barney.
+- Some lab and assignment programs are based on starter code from the course. `reduce.c` is by Wes Kendall ([mpitutorial.com](https://www.mpitutorial.com)). `mpi_scatter.c` and `mpi_vector.c` are by Blaise Barney.
 - `stb_image.h` is by Sean Barrett ([nothings/stb](https://github.com/nothings/stb), public domain).
 
 Groupmates' names and matric numbers, signatures and team photos were removed from the reports and slides.
